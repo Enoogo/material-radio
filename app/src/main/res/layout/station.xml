@@ -1,0 +1,21 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/SurfaceCard"
+    android:clickable="true" android:focusable="true" android:layout_marginBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingStart="14dp" android:paddingEnd="6dp" android:paddingTop="16dp"
+        android:paddingBottom="16dp" android:gravity="center_vertical">
+        <ImageView android:contentDescription="@null" android:id="@+id/station_icon" style="@style/LeadIcon" android:layout_width="36dp"
+            android:layout_height="36dp" android:layout_marginEnd="12dp" android:src="@drawable/ic_play_circle" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical"
+            android:layout_height="wrap_content">
+            <TextView android:id="@+id/name" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2"
+                android:textAppearance="@style/TextAppearance.Material3.TitleMedium"/>
+            <TextView android:id="@+id/address" style="@style/SmallText" android:ellipsize="end" android:maxLines="1"/>
+            <TextView android:id="@+id/note" style="@style/SmallText" android:layout_marginTop="4dp"
+                android:maxLines="3" android:ellipsize="end"/>
+        </LinearLayout>
+        <ImageButton android:id="@+id/options" style="@style/ActionIcon"
+            android:src="@drawable/ic_more_vert" android:contentDescription="@string/edit_station"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

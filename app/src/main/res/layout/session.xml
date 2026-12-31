@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingBottom="12dp" android:orientation="vertical">
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="?attr/colorOutlineVariant" android:layout_marginBottom="12dp"/>
+    <TextView android:id="@+id/date" style="@style/SmallText"/>
+    <TextView android:id="@+id/span" style="@style/SmallText" android:textColor="?attr/colorOnSurface"
+        android:fontFeatureSettings="tnum" android:textSize="15sp" android:layout_marginTop="2dp"/>
+    <TextView android:id="@+id/elapsed" style="@style/SmallText"
+        android:textColor="?attr/colorPrimary" android:layout_marginTop="4dp"/>
+</LinearLayout>

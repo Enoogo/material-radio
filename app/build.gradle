@@ -1,0 +1,64 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.enoogo.materialradio'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.enoogo.materialradio'
+        minSdk 24
+        targetSdk 35
+        versionCode 5
+        resourceConfigurations += ['en']
+        versionName '1.2.0'
+    }
+
+    // Unconfigured release builds stay unsigned. Never substitute a debug certificate.
+    signingConfigs {
+        if (System.getenv('RADIO_KEYSTORE')) {
+            release {
+                storeFile file(System.getenv('RADIO_KEYSTORE'))
+                storePassword System.getenv('RADIO_STORE_PASSWORD')
+                enableV2Signing true
+                enableV3Signing true
+                keyAlias 'materialradio'
+                keyPassword System.getenv('RADIO_STORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix '.debug'
+        }
+        release {
+            if (signingConfigs.findByName('release') != null) {
+                signingConfig signingConfigs.release
+            }
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'androidx.exifinterface:exifinterface:1.4.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+}

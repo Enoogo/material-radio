@@ -1,0 +1,167 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar style="@style/TitleBar"
+        android:id="@+id/settings_toolbar" app:title="@string/settings"
+        app:navigationContentDescription="@string/back" app:navigationIcon="@drawable/ic_arrow_back"/>
+
+    <androidx.core.widget.NestedScrollView android:id="@+id/settings_scroll"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingStart="@dimen/screen_padding"
+        android:paddingEnd="@dimen/screen_padding" android:paddingBottom="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView style="@style/Section" android:text="@string/playback"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SurfaceCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="2dp">
+                <LinearLayout android:id="@+id/auto_stop_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_timer" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView style="@style/RowTitle" android:text="@string/auto_stop"/>
+                        <TextView style="@style/SmallText" android:id="@+id/auto_stop_summary"
+                            android:textColor="?attr/colorPrimary"/>
+                    </LinearLayout>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/auto_stop_info"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/auto_stop_switch" android:contentDescription="@string/auto_stop"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:saveEnabled="false" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/auto_start_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_alarm" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView style="@style/RowTitle" android:text="@string/auto_start"/>
+                        <TextView style="@style/SmallText" android:id="@+id/auto_start_summary"
+                            android:textColor="?attr/colorPrimary"/>
+                    </LinearLayout>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/auto_start_info"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/auto_start_switch" android:contentDescription="@string/auto_start"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:saveEnabled="false" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/retry_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_refresh" />
+                    <TextView style="@style/OptionText" android:text="@string/retry"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/retry_info"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/retry_switch" android:contentDescription="@string/retry"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:saveEnabled="false" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/interval_row" style="@style/SubOption">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_schedule" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView style="@style/RowTitle" android:text="@string/interval"/>
+                        <TextView style="@style/SmallText" android:id="@+id/interval_summary"
+                            android:textColor="?attr/colorPrimary"/>
+                    </LinearLayout>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/interval_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Section" android:text="@string/appearance"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SurfaceCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="2dp">
+                <LinearLayout android:id="@+id/player_bottom_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_vertical_align_bottom" />
+                    <TextView style="@style/OptionText" android:text="@string/player_bottom"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/player_bottom_info"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/player_bottom_switch" android:contentDescription="@string/player_bottom"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:saveEnabled="false" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/color_palette_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_palette" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView style="@style/RowTitle" android:text="@string/color_palette"/>
+                        <TextView style="@style/SmallText" android:id="@+id/color_palette_summary"
+                            android:textColor="?attr/colorPrimary"/>
+                    </LinearLayout>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/color_palette_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/shortcut_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_image" />
+                    <TextView style="@style/OptionText" android:text="@string/shortcut"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/shortcut_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/storage_row" style="@style/SubOption">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_storage" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView style="@style/RowTitle" android:text="@string/image_storage"/>
+                        <TextView style="@style/SmallText" android:id="@+id/storage_summary"
+                            android:textColor="?attr/colorPrimary"/>
+                    </LinearLayout>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/storage_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Section" android:text="@string/history"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SurfaceCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="2dp">
+                <LinearLayout android:id="@+id/history_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_history" />
+                    <TextView style="@style/OptionText" android:text="@string/history_title"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/history_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Section" android:text="@string/data"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SurfaceCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:padding="6dp">
+                    <com.google.android.material.button.MaterialButton android:id="@+id/import_button"
+                        style="@style/FlatButton" android:text="@string/import_csv" app:icon="@drawable/ic_upload"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/export_button"
+                        style="@style/FlatButton" android:text="@string/export_csv" app:icon="@drawable/ic_download"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/data_info"/>
+                </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Section" android:text="@string/power"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SurfaceCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="2dp">
+                <LinearLayout android:id="@+id/battery_row" style="@style/OptionRow">
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:src="@drawable/ic_battery_saver" />
+                    <TextView style="@style/OptionText" android:text="@string/battery_settings"/>
+                    <ImageButton android:contentDescription="@string/info_about" style="@style/HelpIcon" android:id="@+id/battery_info"/>
+                    <ImageView android:contentDescription="@null" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                        android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

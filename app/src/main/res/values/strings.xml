@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">Material Radio</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="resume">Resume</string>
+    <string name="ready_to_play">Ready to play</string>
+    <string name="playing">On air</string>
+    <string name="paused">Paused</string>
+    <string name="buffering">Connecting…</string>
+    <string name="retrying">Reconnecting…</string>
+    <string name="playback_error">Stream unavailable</string>
+    <string name="focus_error">Audio is in use</string>
+    <string name="notification_channel_title">Radio playback</string>
+    <string name="notification_channel_description">Playback controls for live radio</string>
+    <string name="url_scheme_error">Enter a valid HTTP or HTTPS stream URL</string>
+    <string name="station_url">Stream URL</string>
+    <string name="station_name">Name (optional)</string>
+    <string name="station_note">Note (optional)</string>
+    <string name="add_station">Add station</string>
+    <string name="edit_station">Edit station</string>
+    <string name="delete_station">Delete station?</string>
+    <string name="station_exists">This URL is already saved</string>
+    <string name="saved_station_message">Station saved</string>
+    <string name="url_hint" translatable="false">https://</string>
+    <string name="station_count">%1$d</string>
+    <string name="stations">Stations</string>
+    <string name="stations_help">Tap a station to play it. Use its menu to change the name, URL or note, or to delete it. Deleting a station keeps past listening sessions.</string>
+    <string name="station_options">Options for %1$s</string>
+    <string name="stream_help">Paste a direct audio stream URL. Tap Play to listen without saving or Add station to save it. Prefer HTTPS for privacy.</string>
+    <string name="playback">Playback</string>
+    <string name="data">Data</string>
+    <string name="power">Background</string>
+    <string name="auto_stop">Auto-stop</string>
+    <string name="auto_stop_summary">Tap the time to set a listening duration in hours and minutes. Tap the dial for five-minute steps or drag for individual minutes. Pausing also pauses the timer.</string>
+    <string name="auto_start">Scheduled play</string>
+    <string name="auto_start_summary">Start the selected station every day at this local time. Allow alarms and reminders for reliable playback when the app is closed.</string>
+    <string name="alarm_access">Allow alarms and reminders</string>
+    <string name="no_stream">Choose a stream first</string>
+    <string name="retry">Auto-reconnect</string>
+    <string name="retry_summary">Reconnect when a stream ends or stalls. Retrying may use more battery and data. Pause or stop to cancel.</string>
+    <string name="interval">Retry interval</string>
+    <string name="interval_help">Choose when to retry after a drop. Repeated failures slow down to save battery. The interval applies only when Auto-reconnect is on.</string>
+    <string name="immediate">Immediately</string>
+    <string name="five_seconds">5 seconds</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="import_csv">Import CSV</string>
+    <string name="csv_hint">Import or export stations in a UTF-8 CSV file with name, url and note columns. Matching URLs are updated. History stays on this device.</string>
+    <string name="battery_settings">Battery settings</string>
+    <string name="battery_help">Live radio uses a foreground service. Pause closes the stream and stops the service. If playback cuts out when the screen turns off, check battery restrictions for this app.</string>
+    <string name="choose_stop_duration">Listening duration · h / min</string>
+    <string name="choose_start_time">Daily start time</string>
+    <string name="appearance">Appearance</string>
+    <string name="color_palette">Theme color</string>
+    <string name="theme_help">Choose a fixed Material 3 color for the app. The launcher icon stays black on cream.</string>
+    <string name="player_bottom">Player at bottom</string>
+    <string name="player_bottom_summary">Keep the player below the station list. Turn this off to show it above the URL field.</string>
+    <string name="shortcut">Home screen icon</string>
+    <string name="shortcut_help">Choose a picture for a pinned shortcut or reuse your saved image. The app drawer icon stays the same.</string>
+    <string name="choose_image">Choose a photo or file</string>
+    <string name="saved_image">Reuse saved image</string>
+    <string name="image_storage">Image storage</string>
+    <string name="keep_copy">Keep a small copy</string>
+    <string name="once">Use once</string>
+    <string name="storage_help">Keep a small copy saves the next shortcut image on this device for reuse. Use once leaves any previously saved copy in place. Your original file stays untouched.</string>
+    <string name="exported_message">Stations exported</string>
+    <string name="imported_message">Stations imported · %1$d</string>
+    <string name="no_import_message">No valid URLs found</string>
+    <string name="export_failed">Could not save the CSV file</string>
+    <string name="import_failed">Could not read the CSV file</string>
+    <string name="daily_at">Daily at %1$02d:%2$02d</string>
+    <string name="info_about">About %1$s</string>
+    <string name="history">History</string>
+    <string name="history_title">Listening history</string>
+    <string name="history_help">Times are local. Weeks start on Monday. Only playback counts. Pauses, buffering and reconnects end a session. Sessions spanning dates contribute only the time within each period. Tap a bar for its station breakdown. Tap a station for start and end times.</string>
+    <string name="hourly">By hour</string>
+    <string name="daily">By day</string>
+    <string name="monthly">By month</string>
+    <string name="year">Year</string>
+    <string name="month">Month</string>
+    <string name="week">Week</string>
+    <string name="day">Day</string>
+    <string name="prev">Previous period</string>
+    <string name="next">Next period</string>
+    <string name="pick_date">Select date</string>
+    <string name="total">Listening time</string>
+    <string name="empty_history">No listening time</string>
+    <string name="history_error">History unavailable</string>
+    <string name="live">Now</string>
+    <string name="more">Show more</string>
+    <string-array name="themes">
+        <item>Amber</item>
+        <item>Red</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Rose</item>
+        <item>Purple</item>
+    </string-array>
+</resources>

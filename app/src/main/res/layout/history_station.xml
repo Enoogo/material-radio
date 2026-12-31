@@ -1,0 +1,30 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/SurfaceCard"
+    android:layout_marginBottom="12dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout android:id="@+id/expand" android:orientation="vertical" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:background="?attr/selectableItemBackground"
+            android:padding="18dp" android:focusable="true" android:clickable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+                <View android:id="@+id/station_color" android:layout_width="12dp"
+                    android:layout_height="12dp" android:layout_marginEnd="10dp"/>
+                <TextView android:id="@+id/name" style="@style/OptionText" android:fontFamily="sans-serif-medium"/>
+                <ImageView android:contentDescription="@null" android:id="@+id/indicator" style="@style/LeadIcon" android:layout_marginEnd="0dp"
+                    android:src="@drawable/ic_expand_more"/>
+            </LinearLayout>
+            <TextView style="@style/SmallText" android:id="@+id/address" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/listened" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_marginTop="8dp" android:textColor="?attr/colorPrimary" android:fontFeatureSettings="tnum"/>
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                android:id="@+id/share" android:max="1000" app:trackThickness="6dp" app:trackCornerRadius="3dp"
+                app:trackColor="?attr/colorOutlineVariant" app:indicatorColor="?attr/colorPrimary" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/segments" android:visibility="gone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingBottom="10dp"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
